@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    .spacer { height: 70px; } /* Height of navbar */
+    .btn_1 { background: orange; color: white; border: none; padding: 10px 20px; border-radius: 5px; }
+    .navbar { background: #f8f9fa; position: fixed; width: 100%; top: 0; z-index: 1000; padding: 10px 0; }
+    .image-container img { width: 100%; height: auto; border-radius: 10px; }
+    .overlay-text { position: absolute; top: 20%; left: 10%; color: white; }
+  </style>
+</head>
+<body>
+
+<!-- Fixed Navbar -->
+<div class="navbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <img class="img_1" src="./assets/envato-market-api-2.svg" alt="Logo" style="height:40px;">
+    <button class="btn_1">BUY NOW</button>
+  </div>
+</div>
+
+<!-- Spacer -->
+<div class="spacer"></div>
+
+<!-- Main Logo and Icons -->
+<div class="container my-4 d-flex align-items-center gap-3 flex-wrap">
+  <img class="img_2" src="./assets/logo-building-text@2x.png" alt="Logo" style="height:50px;">
+  <!-- Add your SVG icons here if needed -->
+</div>
+
+<!-- Navigation Links -->
+<div class="container mb-4">
+  <div class="row">
+    <div class="col-12">
+      <ul class="nav justify-content-start flex-wrap gap-3">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacts</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Elements</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Featured Image with Overlay -->
+<div class="container position-relative mb-5">
+  <img class="img-fluid rounded" src="./assets/harbour image.webp" alt="Harbour">
+  <div class="overlay-text">
+    <h1>Futuristic Home and Offices</h1>
+    <p>For most, the word "house" conjures images of rectangular dwelling with front porches and chimneys. Front lawns and garages too.</p>
+  </div>
+</div>
+
+<!-- Call to Action -->
+<div class="container mb-5 text-center">
+  <h2>
+    Looking for quality and affordable constructor for your next project
+    <button class="btn_1">GET A QUOTE ></button>
+  </h2>
+</div>
+
+<!-- Image Row with Descriptions -->
+<div class="container my-5">
+  <div class="row text-center">
+    <!-- First Image -->
+    <div class="col-lg-4 col-md-6 mb-4">
+      <img class="img-fluid rounded" src="./assets/harbour image.webp" alt="Harbour">
+      <p class="mt-2">Harbour view: Calm and serene environment.</p>
+    </div>
+
+    <!-- Second Image -->
+    <div class="col-lg-4 col-md-6 mb-4">
+      <img class="img-fluid rounded" src="./assets/harbour image.webp" alt="Office">
+      <p class="mt-2">Modern office building: Sleek and futuristic design.</p>
+    </div>
+
+    <!-- Third Image -->
+    <div class="col-lg-4 col-md-6 mb-4">
+      <img class="img-fluid rounded" src="./assets/harbour image.webp" alt="Home">
+      <p class="mt-2">Luxury home: Comfortable and stylish living space.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
